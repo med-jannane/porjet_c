@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Nature Gallery</h1>
+            <p>Explore the world through six photographs.</p>
+        </header>
+
+        <div id="image" aria-live="polite">Hover over an image below to display here.</div>
+
+        <section class="gallery" aria-label="Nature photographs">
+            <img class="preview" src="images/lake.jpg" alt="Alpine lake"
+                tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()"
+                onfocus="upDate(this)" onblur="unDo()" onclick="upDate(this)">
+            <img class="preview" src="images/forest.jpg" alt="Green forest"
+                tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()"
+                onfocus="upDate(this)" onblur="unDo()" onclick="upDate(this)">
+            <img class="preview" src="images/desert.jpg" alt="Golden desert dunes"
+                tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()"
+                onfocus="upDate(this)" onblur="unDo()" onclick="upDate(this)">
+            <img class="preview" src="images/coast.jpg" alt="Rocky coastline"
+                tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()"
+                onfocus="upDate(this)" onblur="unDo()" onclick="upDate(this)">
+            <img class="preview" src="images/waterfall.jpg" alt="Forest waterfall"
+                tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()"
+                onfocus="upDate(this)" onblur="unDo()" onclick="upDate(this)">
+            <img class="preview" src="images/mountain.jpg" alt="Snowy mountain"
+                tabindex="0" onmouseover="upDate(this)" onmouseout="unDo()"
+                onfocus="upDate(this)" onblur="unDo()" onclick="upDate(this)">
+        </section>
+    </main>
+</body>
+</html>
